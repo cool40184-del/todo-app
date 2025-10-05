@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>ToDoリスト</title>
+</head>
+
+
+
+<body>
+  
+ <h1>カテゴリ別ToDoリスト</h1>
+
+
+
+<div class="category">
+  <input type="text" value="題目" class="category-title" />
+  
+    <!-- タスク入力欄と追加ボタン -->
+  <input type="text" placeholder="タスクを入力" class="task-input" />
+  <button class="add-btn">追加</button>
+  
+  <ul class="task-list">
+    <li>（ここにタスクが入る）</li>
+  </ul>
+  
+  
+</div>
+
+<div class="category">
+  <input type="text" value="題目" class="category-title" />
+
+  <input type="text" placeholder="タスクを入力" class="task-input" />
+  <button class="add-btn">追加</button>
+
+  <ul class="task-list">
+    <li>（ここにタスクが入る）</li>
+  </ul>
+</div>
+
+
+<script src="app.js"></script>
+
+</body>
+</html>
